@@ -1,4 +1,4 @@
-**Proje Yazarı:** Mustafa_Ale3mdar
+**Proje Yazarı:** Mustafa_Alemdar
 
 # Kod-Asistan v0.1
 
